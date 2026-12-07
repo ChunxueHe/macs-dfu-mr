@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "GWAS of mild autonomous cortisol secretion and two-sample and drug-target Mendelian randomization analyses of diabetic foot ulcer"
+message: "If you use this code, please cite the associated manuscript."
+authors:
+  - family-names: Zeng
+    given-names: Qinglian
+version: 1.0.0
+date-released: "2026-12-07"
